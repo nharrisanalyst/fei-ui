@@ -30,8 +30,3 @@ dist-ssr
 storybook-static
 
 # Terraform
-.terraform/
-*.tfstate
-*.tfstate.*
-crash.log
-*.tfvars
